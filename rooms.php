@@ -3,7 +3,7 @@ require 'db.php';
 
 $message = "";
 
-// ADD
+
 if (isset($_POST['add'])) {
     $room_type = mysqli_real_escape_string($conn, $_POST['room_type']);
     $price     = (float) $_POST['price'];
@@ -17,7 +17,6 @@ if (isset($_POST['add'])) {
     }
 }
 
-// UPDATE
 if (isset($_POST['update'])) {
     $room_id   = (int) $_POST['room_id'];
     $room_type = mysqli_real_escape_string($conn, $_POST['room_type']);
@@ -28,7 +27,7 @@ if (isset($_POST['update'])) {
     $message = "Room updated successfully.";
 }
 
-// DELETE
+
 if (isset($_GET['delete'])) {
     $room_id = (int) $_GET['delete'];
     $sql = "DELETE FROM Rooms_Tbl WHERE room_id=$room_id";
@@ -36,7 +35,6 @@ if (isset($_GET['delete'])) {
     $message = "Room deleted.";
 }
 
-// FETCH for edit
 $edit_data = null;
 if (isset($_GET['edit'])) {
     $room_id   = (int) $_GET['edit'];
@@ -44,7 +42,6 @@ if (isset($_GET['edit'])) {
     $edit_data = mysqli_fetch_assoc($result);
 }
 
-// FETCH all rooms
 $rooms = mysqli_query($conn, "SELECT * FROM Rooms_Tbl ORDER BY room_id ASC");
 ?>
 <!DOCTYPE html>
@@ -64,7 +61,6 @@ $rooms = mysqli_query($conn, "SELECT * FROM Rooms_Tbl ORDER BY room_id ASC");
         <div class="alert"><?= $message ?></div>
     <?php endif; ?>
 
-    <!-- FORM -->
     <div class="form-box">
         <h3><?= $edit_data ? "Edit Room" : "Add Room" ?></h3>
         <form method="POST">
@@ -96,7 +92,6 @@ $rooms = mysqli_query($conn, "SELECT * FROM Rooms_Tbl ORDER BY room_id ASC");
         </form>
     </div>
 
-    <!-- TABLE -->
     <table>
         <thead>
             <tr>
