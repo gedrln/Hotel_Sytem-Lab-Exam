@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    padding: 20px;
+}
+
+
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+    color: #444;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.menu-grid {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.menu-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 16px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    transition: background 0.15s;
+}
+
+
+
+
+
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background: #fff;
+}
+
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-primary  { background: #2d3238; color: #fff; }
+
+.btn-secondary { background: #6c757d; color: #fff; }
+
+.btn-back  { background: #6c757d; color: #fff; margin-bottom: 12px; }
+
+.btn-edit  { background: #194e57; color: #fff; }
+
+.btn-delete { background: #3b191d; color: #fff; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+thead tr {
+    background: #e9ecef;
+}
+
+th {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 13px;
+    color: #555;
+    border-bottom: 2px solid #dee2e6;
+}
+
+td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+tr:hover td {
+    background: #f8f9fa;
+}
+
+.action-cell {
+    display: flex;
+    gap: 6px;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    padding: 16px;
+    font-style: italic;
+}
+
+.join-note {
+    font-size: 12px;
+    color: #888;
+    margin: 8px 0 4px;
+}
