@@ -3,7 +3,6 @@ require 'db.php';
 
 $message = "";
 
-// ADD
 if (isset($_POST['add'])) {
     $firstname = mysqli_real_escape_string($conn, $_POST['firstname']);
     $lastname  = mysqli_real_escape_string($conn, $_POST['lastname']);
@@ -17,7 +16,7 @@ if (isset($_POST['add'])) {
     }
 }
 
-// UPDATE
+
 if (isset($_POST['update'])) {
     $guest_id  = (int) $_POST['guest_id'];
     $firstname = mysqli_real_escape_string($conn, $_POST['firstname']);
@@ -28,7 +27,7 @@ if (isset($_POST['update'])) {
     $message = "Guest updated successfully.";
 }
 
-// DELETE
+
 if (isset($_GET['delete'])) {
     $guest_id = (int) $_GET['delete'];
     $sql = "DELETE FROM Guests_Tbl WHERE guest_id=$guest_id";
@@ -36,7 +35,6 @@ if (isset($_GET['delete'])) {
     $message = "Guest deleted.";
 }
 
-// FETCH for edit
 $edit_data = null;
 if (isset($_GET['edit'])) {
     $guest_id  = (int) $_GET['edit'];
@@ -44,7 +42,6 @@ if (isset($_GET['edit'])) {
     $edit_data = mysqli_fetch_assoc($result);
 }
 
-// FETCH all guests
 $guests = mysqli_query($conn, "SELECT * FROM Guests_Tbl ORDER BY guest_id ASC");
 ?>
 <!DOCTYPE html>
@@ -64,7 +61,6 @@ $guests = mysqli_query($conn, "SELECT * FROM Guests_Tbl ORDER BY guest_id ASC");
         <div class="alert"><?= $message ?></div>
     <?php endif; ?>
 
-    <!-- FORM -->
     <div class="form-box">
         <h3><?= $edit_data ? "Edit Guest" : "Add Guest" ?></h3>
         <form method="POST">
@@ -96,7 +92,6 @@ $guests = mysqli_query($conn, "SELECT * FROM Guests_Tbl ORDER BY guest_id ASC");
         </form>
     </div>
 
-    <!-- TABLE -->
     <table>
         <thead>
             <tr>
