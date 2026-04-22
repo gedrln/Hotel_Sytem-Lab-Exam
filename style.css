@@ -11,8 +11,6 @@ body {
     padding: 20px;
 }
 
-
-
 h1 {
     font-size: 26px;
     margin-bottom: 6px;
@@ -58,10 +56,6 @@ h3 {
 }
 
 
-
-
-
-
 .form-group {
     margin-bottom: 12px;
 }
@@ -84,8 +78,6 @@ h3 {
     background: #fff;
 }
 
-
-/* Buttons */
 .btn {
     display: inline-block;
     padding: 7px 14px;
@@ -98,15 +90,26 @@ h3 {
     text-align: center;
 }
 
-.btn-primary  { background: #2d3238; color: #fff; }
+.btn-primary  { 
+    background: #2d3238; 
+    color: #fff; }
 
-.btn-secondary { background: #6c757d; color: #fff; }
+.btn-secondary { 
+    background: #6c757d; 
+    color: #fff; }
 
-.btn-back  { background: #6c757d; color: #fff; margin-bottom: 12px; }
+.btn-back  { 
+    background: #6c757d; 
+    color: #fff; 
+    margin-bottom: 12px; }
 
-.btn-edit  { background: #194e57; color: #fff; }
+.btn-edit  { 
+    background: #194e57; 
+    color: #fff; }
 
-.btn-delete { background: #3b191d; color: #fff; }
+.btn-delete { 
+    background: #3b191d; 
+    color: #fff; }
 
 table {
     width: 100%;
